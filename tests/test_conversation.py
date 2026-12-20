@@ -111,9 +111,16 @@ def test_offline_check_asks_the_three_fixed_questions_in_the_customers_language(
     assert all(c.source == "keywords" for c in conv.result().cues)
 
 
-def test_keywords_cannot_read_a_denial():
+def test_keywords_skip_a_plain_denial():
+    assert find_cues(["No, nobody asked me to keep anything secret"]) == []
+    assert find_cues(["Nahi, kisi ne nahi kaha. Bas officer sahab ne bola tha"]) == [("AUTHORITY_CALLER", "officer")]
+    assert find_cues(["नहीं, किसी ने नहीं कहा। उन्होंने कहा किसी को मत बताना"]) == [("SECRECY", "किसी को मत बताना")]
+    assert find_cues(["He told me not to tell anyone"]) == [("SECRECY", "not to tell")]  # the warning itself
+
+
+def test_keywords_cannot_read_meaning():
     """A known weakness of the baseline, and one reason the AI exists."""
-    assert find_cues(["No, nobody asked me to keep anything secret"]) == [("SECRECY", "secret")]
+    assert find_cues(["There was nothing secret about it"]) == [("SECRECY", "secret")]
 
 
 def test_keywords_miss_a_coached_cover_story():

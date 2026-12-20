@@ -2,9 +2,10 @@
 
 It finds the same cues as the AI by looking for fixed words and phrases in
 English, Hinglish and Hindi. It needs no network and never invents anything,
-but it can't read meaning: "nobody asked me to keep it secret" still matches
-"secret", and a cover story with none of these words matches nothing. The
-evaluation compares the two on the same conversations.
+but it can't read meaning. It skips a sentence that opens with a plain denial
+("nobody asked me to keep it secret"), but any other phrasing ("there was
+nothing secret about it") still matches, and a cover story with none of these
+words matches nothing. The evaluation compares the two on the same conversations.
 """
 
 from __future__ import annotations
@@ -74,17 +75,34 @@ PATTERNS: dict[str, list[str]] = {
 
 _COMPILED = {code: [re.compile(p, _EN) for p in pats] for code, pats in PATTERNS.items()}
 
+# "Nobody asked me...", "kisi ne nahi kaha...": words matched after one of these,
+# in the same sentence, are being denied, so they don't count.
+_DENIAL = re.compile(
+    r"\b(nobody|no one|no-one|not anyone|koi nahi|kisi ne (bhi )?(nahi|nahin|na)\b)|किसी ने (भी )?नहीं|कोई नहीं",
+    _EN,
+)
+_SENTENCE = re.compile(r"[^.!?।]+")
+
 
 def prepare(text: str) -> str:
     """Normalise Unicode and drop the Hindi nukta so spelling variants match."""
     return unicodedata.normalize("NFC", text).replace("\u093c", "")
 
 
+def _search(pattern: re.Pattern, reply: str) -> re.Match | None:
+    """The first match in a sentence that doesn't deny it."""
+    for sentence in _SENTENCE.findall(prepare(reply)):
+        match = pattern.search(sentence)
+        if match and not _DENIAL.search(sentence[: match.start()]):
+            return match
+    return None
+
+
 def find_cues(replies: list[str]) -> list[tuple[str, str]]:
     """(cue code, matched words) for each cue found in any reply, first match only."""
     found: list[tuple[str, str]] = []
     for code, patterns in _COMPILED.items():
-        match = next((m for reply in replies for p in patterns if (m := p.search(prepare(reply)))), None)
+        match = next((m for reply in replies for p in patterns if (m := _search(p, reply))), None)
         if match:
             found.append((code, match.group(0)))
     return found
