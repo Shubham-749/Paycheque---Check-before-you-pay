@@ -1,0 +1,313 @@
+[
+  {
+    "customer_id": "C01",
+    "name": "Kamla Devi Sharma",
+    "age": 68,
+    "city": "Jaipur",
+    "language": "hi",
+    "occupation": "Retired school teacher",
+    "balance": 850000,
+    "account_age_years": 31,
+    "usual_hours": [
+      8,
+      20
+    ],
+    "trusted_contact": "Son (Vikram)",
+    "known_payees": [
+      {
+        "payee_id": "vikram.s@upi",
+        "name": "Vikram Sharma",
+        "category": "family"
+      },
+      {
+        "payee_id": "jvvnl.bill@upi",
+        "name": "Electricity Board",
+        "category": "utility"
+      },
+      {
+        "payee_id": "gupta.kirana@upi",
+        "name": "Gupta Kirana Store",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "shree.pharmacy@upi",
+        "name": "Shree Pharmacy",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "mandir.trust@upi",
+        "name": "Temple Trust",
+        "category": "merchant"
+      }
+    ]
+  },
+  {
+    "customer_id": "C02",
+    "name": "Arjun Menon",
+    "age": 26,
+    "city": "Bengaluru",
+    "language": "en",
+    "occupation": "Software engineer",
+    "balance": 220000,
+    "account_age_years": 4,
+    "usual_hours": [
+      9,
+      23
+    ],
+    "trusted_contact": null,
+    "known_payees": [
+      {
+        "payee_id": "landlord.reddy@upi",
+        "name": "K. Reddy",
+        "category": "rent"
+      },
+      {
+        "payee_id": "rahul.flat@upi",
+        "name": "Rahul (flatmate)",
+        "category": "individual"
+      },
+      {
+        "payee_id": "foodapp.pay@upi",
+        "name": "Food delivery app",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "fitzone.gym@upi",
+        "name": "FitZone Gym",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "menon.amma@upi",
+        "name": "Lakshmi Menon",
+        "category": "family"
+      }
+    ]
+  },
+  {
+    "customer_id": "C03",
+    "name": "Rajesh Patel",
+    "age": 45,
+    "city": "Indore",
+    "language": "hinglish",
+    "occupation": "Shop owner (hardware)",
+    "balance": 400000,
+    "account_age_years": 18,
+    "usual_hours": [
+      7,
+      22
+    ],
+    "trusted_contact": "Wife (Hetal)",
+    "known_payees": [
+      {
+        "payee_id": "mahavir.traders@upi",
+        "name": "Mahavir Traders",
+        "category": "supplier"
+      },
+      {
+        "payee_id": "om.steel@upi",
+        "name": "Om Steel Suppliers",
+        "category": "supplier"
+      },
+      {
+        "payee_id": "mpez.bill@upi",
+        "name": "Electricity Board",
+        "category": "utility"
+      },
+      {
+        "payee_id": "staff.ramu@upi",
+        "name": "Ramu (staff)",
+        "category": "staff"
+      },
+      {
+        "payee_id": "dps.school@upi",
+        "name": "School fees",
+        "category": "merchant"
+      }
+    ]
+  },
+  {
+    "customer_id": "C04",
+    "name": "Sunita Rao",
+    "age": 52,
+    "city": "Hyderabad",
+    "language": "en",
+    "occupation": "Homemaker",
+    "balance": 150000,
+    "account_age_years": 22,
+    "usual_hours": [
+      9,
+      21
+    ],
+    "trusted_contact": "Husband (Prakash)",
+    "known_payees": [
+      {
+        "payee_id": "ratnadeep.store@upi",
+        "name": "Supermarket",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "ananya.rao@upi",
+        "name": "Ananya Rao",
+        "category": "family"
+      },
+      {
+        "payee_id": "lakshmi.help@upi",
+        "name": "Lakshmi (house help)",
+        "category": "staff"
+      },
+      {
+        "payee_id": "fibernet.bill@upi",
+        "name": "Internet provider",
+        "category": "utility"
+      }
+    ]
+  },
+  {
+    "customer_id": "C05",
+    "name": "Priya Singh",
+    "age": 20,
+    "city": "Delhi",
+    "language": "hinglish",
+    "occupation": "College student",
+    "balance": 18000,
+    "account_age_years": 2,
+    "usual_hours": [
+      9,
+      24
+    ],
+    "trusted_contact": "Father (Ajay)",
+    "known_payees": [
+      {
+        "payee_id": "canteen.du@upi",
+        "name": "College canteen",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "neha.friend@upi",
+        "name": "Neha (friend)",
+        "category": "individual"
+      },
+      {
+        "payee_id": "recharge.app@upi",
+        "name": "Mobile recharge",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "bookhub@upi",
+        "name": "Book Hub",
+        "category": "merchant"
+      }
+    ]
+  },
+  {
+    "customer_id": "C06",
+    "name": "Dr. Farhan Qureshi",
+    "age": 39,
+    "city": "Lucknow",
+    "language": "en",
+    "occupation": "Doctor",
+    "balance": 600000,
+    "account_age_years": 12,
+    "usual_hours": [
+      7,
+      23
+    ],
+    "trusted_contact": null,
+    "known_payees": [
+      {
+        "payee_id": "clinic.rent@upi",
+        "name": "Clinic landlord",
+        "category": "rent"
+      },
+      {
+        "payee_id": "nurse.salma@upi",
+        "name": "Salma (nurse)",
+        "category": "staff"
+      },
+      {
+        "payee_id": "medsupply@upi",
+        "name": "MedSupply Distributors",
+        "category": "supplier"
+      },
+      {
+        "payee_id": "abbu.ammi@upi",
+        "name": "Qureshi (parents)",
+        "category": "family"
+      }
+    ]
+  },
+  {
+    "customer_id": "C07",
+    "name": "Col. (Retd.) Harbhajan Gill",
+    "age": 72,
+    "city": "Chandigarh",
+    "language": "hinglish",
+    "occupation": "Retired army officer",
+    "balance": 2200000,
+    "account_age_years": 40,
+    "usual_hours": [
+      7,
+      20
+    ],
+    "trusted_contact": "Daughter (Simran)",
+    "known_payees": [
+      {
+        "payee_id": "gurpreet.gill@upi",
+        "name": "Gurpreet Gill (grandson)",
+        "category": "family"
+      },
+      {
+        "payee_id": "officers.club@upi",
+        "name": "Officers' Club",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "cesc.bill@upi",
+        "name": "Electricity Board",
+        "category": "utility"
+      },
+      {
+        "payee_id": "caretaker.raju@upi",
+        "name": "Raju (caretaker)",
+        "category": "staff"
+      }
+    ]
+  },
+  {
+    "customer_id": "C08",
+    "name": "Meera Iyer",
+    "age": 34,
+    "city": "Chennai",
+    "language": "en",
+    "occupation": "Marketing manager",
+    "balance": 300000,
+    "account_age_years": 9,
+    "usual_hours": [
+      8,
+      23
+    ],
+    "trusted_contact": "Husband (Karthik)",
+    "known_payees": [
+      {
+        "payee_id": "adyar.flats@upi",
+        "name": "Adyar Flats (rent)",
+        "category": "rent"
+      },
+      {
+        "payee_id": "nanny.selvi@upi",
+        "name": "Selvi (nanny)",
+        "category": "staff"
+      },
+      {
+        "payee_id": "shopkart@upi",
+        "name": "Online shopping",
+        "category": "merchant"
+      },
+      {
+        "payee_id": "tneb.bill@upi",
+        "name": "Electricity Board",
+        "category": "utility"
+      }
+    ]
+  }
+]
